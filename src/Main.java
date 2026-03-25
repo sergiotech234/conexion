@@ -13,6 +13,7 @@ public class Main {
             System.out.println("Conectado");
         }catch(SQLException e){
             System.out.println("Error: "+e.getMessage());
+
         }
     }
 }
