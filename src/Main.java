@@ -8,6 +8,7 @@ public class Main {
         String user="RIBERA";
         String password="ribera";
 
+
         try (Connection conn = DriverManager.getConnection(url,user,password)){
             System.out.println("Conectado");
         }catch(SQLException e){
